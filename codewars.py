@@ -1150,3 +1150,26 @@ Examples (Input -> Output)
 def reverse_list(l):
     return l[::-1]
 print(reverse_list([1, 2, 3, 4]))
+
+"""Sum Mixed Array
+Given an array of integers as strings and numbers, return the sum of the array values as if all were numbers.
+
+Return your answer as a number.
+"""
+def sum_mix(arr):
+    total = 0
+
+    for a in arr:
+        total += int(a)
+    return total
+print(sum_mix(['1', '2', 3, '4', 5]))
+
+
+"""Grasshopper - Terminal game combat function"""
+def combat(health, damage):
+    new_health = health- damage
+    if new_health < 0:
+        return 0
+    else:
+        return new_health
+print(combat(100, 16))
