@@ -6,3 +6,5 @@ def msg(name):
 f = msg
 
 print(f('Aayush'))
+
+

@@ -1173,3 +1173,4 @@ def combat(health, damage):
     else:
         return new_health
 print(combat(100, 16))
+

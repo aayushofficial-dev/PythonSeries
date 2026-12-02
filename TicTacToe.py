@@ -71,7 +71,7 @@ while True:
         print(players[current_player], 'wins!')
         break
 
-    if len(occupied) == 9:
+    if len(occupied) == 9: 
         display_board()
         print("It's a draw!")
         break
