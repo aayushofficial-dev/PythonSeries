@@ -530,4 +530,19 @@ print('Now, Using lambda function')
 square = lambda x: x * x
 print(square(5))
 
-# 
+import time
+N = 1_000_000
+
+list_a = list(range(N))
+list_b = list(range(N))
+# arr_a = np.arange(N)
+# arr_b = np.arange(N)
+
+# 1. Element-wise Addition (1,000,000)
+
+start = time.time()
+py_add = [a + b for a, b in zip(list_a, list_b)]
+py_add_t = time.time() - start
+
+print(py_add)
+print(py_add_t)
