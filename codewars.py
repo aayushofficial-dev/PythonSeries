@@ -1191,3 +1191,4 @@ def remove_url_anchor(url):
         result += u
     return result
 print(remove_url_anchor("www.codewars.com#about"))
+
