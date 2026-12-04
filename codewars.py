@@ -874,7 +874,7 @@ def add_binary(a, b):
         total = total // 2
 
     return binary_str
-print(add_binary(1, 1))
+print(add_binary(1, 1)) 
 
 """is_even"""
 def is_even(n):
@@ -1167,10 +1167,27 @@ print(sum_mix(['1', '2', 3, '4', 5]))
 
 """Grasshopper - Terminal game combat function"""
 def combat(health, damage):
-    new_health = health- damage
+    new_health = health - damage
     if new_health < 0:
-        return 0
+        return 0 
     else:
         return new_health
 print(combat(100, 16))
 
+"""Remove anchor from url
+Complete the function/method so that it returns the url with anything after the anchor (#) removed.
+
+Examples
+
+"www.codewars.com#about" --> "www.codewars.com"
+"""
+
+def remove_url_anchor(url):
+    # TODO: compelete
+    result = ""
+    for u in url:
+        if u == '#':
+            break
+        result += u
+    return result
+print(remove_url_anchor("www.codewars.com#about"))
