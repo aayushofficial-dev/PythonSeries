@@ -1192,3 +1192,20 @@ def remove_url_anchor(url):
     return result
 print(remove_url_anchor("www.codewars.com#about"))
 
+"""Plural
+We need a simple function that determines if a plural is needed or not. It should take a number, and return true if a plural should be used with that number or false if not. This would be useful when printing out a string such as 5 minutes, 14 apples, or 1 sun.
+"""
+
+def plural(n):
+    if n == 1:
+        return False
+
+    elif n > 1 or n == 0:
+        return True
+
+    else:
+        return False
+
+print(plural(1))
+print(plural(0))
+print(plural(5))
