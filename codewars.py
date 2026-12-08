@@ -1251,3 +1251,42 @@ def hoop_count(n):
         return "Keep at it until you get it."
 
 print(hoop_count(5))
+
+
+"""Reversing Words in a String
+You need to write a function that reverses the words in a given string. Words are always separated by a single space.
+
+As the input may have trailing spaces, you will also need to ignore unneccesary whitespace.
+
+Example (Input --> Output)
+
+"Hello World" --> "World Hello"
+"Hi There." --> "There. Hi"
+"""
+
+def reverse(st):
+    # Your code here
+    words = []
+    current_word = " "
+
+    for char in st:
+        if char != ' ':
+            current_word += char
+        else:
+            if current_word != "":
+                words.append(current_word)
+                current_word = ""
+
+    if current_word != "":
+        words.append(current_word)
+
+    result = ""
+
+    for i in range(len(words) -1, -1, -1):
+        result += words[i]
+        if i > 0:
+            result += " "
+
+    return result
+print(reverse("Hello World"))
+
