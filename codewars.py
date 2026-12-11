@@ -1319,3 +1319,22 @@ def find_difference(a, b):
     else:
         return result2 - result1
 print(find_difference([2, 2, 3], [5, 4, 1]))
+
+
+"""Powers of 2
+Complete the function that takes a non-negative integer n as input, and returns a list of all the powers of 2 with the exponent ranging from 0 to n ( inclusive ).
+
+Examples
+
+n = 0  ==> [1]        # [2^0]
+n = 1  ==> [1, 2]     # [2^0, 2^1]
+n = 2  ==> [1, 2, 4]  # [2^0, 2^1, 2^2]
+"""
+def powers_of_two(n):
+    result = []
+    if n >= 0:
+        for i in range(n + 1):
+            result.append(2 ** i)
+
+    return result
+print(powers_of_two(2))
