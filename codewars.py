@@ -1338,3 +1338,4 @@ def powers_of_two(n):
 
     return result
 print(powers_of_two(2))
+ 
