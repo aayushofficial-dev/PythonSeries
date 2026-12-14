@@ -5,5 +5,6 @@ data = {
     "duration" : [50, 45, 40]
 }
 c = pd.DataFrame(data)
+print(pd.options.display.max_rows)
 print(c)
 
